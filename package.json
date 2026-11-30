@@ -1,0 +1,13 @@
+{
+  "name": "ludoteca",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "node --env-file=.env servidor.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
