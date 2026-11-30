@@ -14,10 +14,10 @@ npm run dev
 Abre http://localhost:3000.
 
 ## Despliegue
-Importa el repositorio en Vercel, selecciona `main` y añade `RAWG_API_KEY` en Environment Variables. Despliega y comprueba Network en F12. No se ha configurado todavía una URL pública.
+Importa el repositorio en Vercel, selecciona `main` y añade `RAWG_API_KEY` en Environment Variables. Despliega y comprueba Network en F12.
 
 ## Documentación
 - [Artefactos OpenSpec](openspec/changes/crear-ludoteca/)
 - [Memoria de decisión](memoria-final.md)
 
-Para validar los artefactos, instala OpenSpec CLI y ejecuta `openspec validate crear-ludoteca --strict`. La inicialización y los comandos interactivos del enunciado aún requieren verificación.
+Para validar los artefactos, instala OpenSpec CLI y ejecuta `openspec validate crear-ludoteca --strict`. Consulta el seguimiento de las verificaciones en [las tareas del proyecto](openspec/changes/crear-ludoteca/tasks.md).

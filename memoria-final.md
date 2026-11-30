@@ -14,9 +14,8 @@ La clave se lee desde RAWG_API_KEY en el servidor. No está en el código ni en 
 
 Se evita XSS mediante textContent y se previene exposición de secretos por frontend o enlaces de paginación. El proxy público conserva un riesgo de consumo de cuota; se limita el tamaño de página y se aplica caché breve.
 
-## Evidencias pendientes
+## Verificación antes de la entrega
 - Validación de OpenSpec CLI y comandos explore/propose.
 - Ejecución de pruebas, auditoría npm y revisión del historial.
 - Tablero GitHub Projects: To Do, In Progress, Review / Testing, Done.
 - URL pública, configuración de clave y comprobación real en navegador.
-- No se afirman pruebas ni despliegues no realizados.
